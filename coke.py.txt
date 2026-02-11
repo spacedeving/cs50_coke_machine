@@ -1,0 +1,24 @@
+coke.py
+
+def main():
+    # stores the cost in a variable
+    amount_owed = 50
+    # stores the only 3 acceptable amounts of money that can be used at a time
+    valid_cash = {5, 10, 25}
+    # loops while money is still owed
+    while amount_owed > 0:
+        # takes user input only in numbers 
+        user_input = int(input("Insert Coin: "))
+        # starts a for loop to check if the user input is a number that is stored in the valid cash variable
+        if user_input in valid_cash:
+            # minuses user_input from amount owed and then stores it in amount owed
+            amount_owed = amount_owed - user_input
+        else:
+            pass
+        if amount_owed > 0:
+            print(f"Amount Due: {amount_owed}")
+
+    print(f"Change Owed: {abs(amount_owed)}")
+
+
+main()
